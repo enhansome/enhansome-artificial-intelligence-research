@@ -18,10 +18,10 @@
                 "language": null,
                 "license": "CC0-1.0",
                 "last_commit": "2025-07-31T02:38:24Z",
-                "open_issues": 518,
+                "open_issues": 517,
                 "owner": "Hannibal046",
                 "repo": "Awesome-LLM",
-                "stars": 27523,
+                "stars": 27524,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -42,7 +42,7 @@
                 "open_issues": 31,
                 "owner": "atfortes",
                 "repo": "Awesome-LLM-Reasoning",
-                "stars": 3715,
+                "stars": 3716,
                 "topics": [
                   "awesome",
                   "chain-of-thought",
@@ -160,7 +160,7 @@
                 "open_issues": 24,
                 "owner": "NVIDIA",
                 "repo": "RULER",
-                "stars": 1644,
+                "stars": 1645,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -218,7 +218,7 @@
                 "open_issues": 1,
                 "owner": "huggingface",
                 "repo": "open-r1",
-                "stars": 26492,
+                "stars": 26493,
                 "topics": []
               },
               "first_seen": "2026-09-21T15:20:35.207Z"
@@ -235,11 +235,11 @@
                 "id": 881221486,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:48:32Z",
-                "open_issues": 1592,
+                "last_commit": "2026-11-30T12:29:58Z",
+                "open_issues": 1583,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24397,
+                "stars": 24416,
                 "topics": []
               },
               "first_seen": "2026-08-31T16:23:40.334Z"
@@ -256,11 +256,11 @@
                 "id": 250510075,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T09:34:37Z",
-                "open_issues": 279,
+                "last_commit": "2026-11-30T21:39:33Z",
+                "open_issues": 291,
                 "owner": "huggingface",
                 "repo": "trl",
-                "stars": 19860,
+                "stars": 19868,
                 "topics": []
               },
               "first_seen": "2026-08-31T16:23:40.334Z"
@@ -309,7 +309,7 @@
                 "open_issues": 10,
                 "owner": "wasiahmad",
                 "repo": "Awesome-LLM-Synthetic-Data",
-                "stars": 1552,
+                "stars": 1553,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -384,7 +384,7 @@
                 "open_issues": 18,
                 "owner": "pingcap",
                 "repo": "awesome-database-learning",
-                "stars": 11276,
+                "stars": 11274,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -439,7 +439,7 @@
                 "open_issues": 5,
                 "owner": "RManLuo",
                 "repo": "Awesome-LLM-KG",
-                "stars": 2617,
+                "stars": 2618,
                 "topics": [
                   "awsome",
                   "chatgpt",
@@ -506,10 +506,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-08-21T18:52:45Z",
-                "open_issues": 1378,
+                "open_issues": 1389,
                 "owner": "e2b-dev",
                 "repo": "awesome-ai-agents",
-                "stars": 31116,
+                "stars": 31131,
                 "topics": [
                   "agent",
                   "ai",
@@ -680,7 +680,7 @@
                 "id": 1070840924,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-24T18:19:43Z",
+                "last_commit": "2026-11-30T15:34:42Z",
                 "open_issues": 70,
                 "owner": "EuniAI",
                 "repo": "awesome-code-agents",
@@ -789,11 +789,11 @@
                 "id": 896335270,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-29T05:48:47Z",
-                "open_issues": 5674,
+                "last_commit": "2026-11-30T09:32:12Z",
+                "open_issues": 5795,
                 "owner": "punkpeye",
                 "repo": "awesome-mcp-servers",
-                "stars": 98638,
+                "stars": 98669,
                 "topics": [
                   "ai",
                   "mcp"
@@ -817,7 +817,7 @@
                 "open_issues": 194,
                 "owner": "lastmile-ai",
                 "repo": "mcp-agent",
-                "stars": 8595,
+                "stars": 8594,
                 "topics": [
                   "agents",
                   "ai",
@@ -844,10 +844,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-06-07T18:57:48Z",
-                "open_issues": 212,
+                "open_issues": 211,
                 "owner": "punkpeye",
                 "repo": "awesome-mcp-clients",
-                "stars": 6648,
+                "stars": 6647,
                 "topics": [
                   "clients",
                   "mcp"
@@ -867,11 +867,11 @@
                 "id": 1086124473,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T16:47:04Z",
+                "last_commit": "2026-11-30T19:50:55Z",
                 "open_issues": 0,
                 "owner": "TeleAI-UAGI",
                 "repo": "Awesome-Agent-Memory",
-                "stars": 741,
+                "stars": 742,
                 "topics": [
                   "agent-memory",
                   "ai-agent",
@@ -914,7 +914,7 @@
                 "open_issues": 31,
                 "owner": "jivoi",
                 "repo": "awesome-ml-for-cybersecurity",
-                "stars": 9594,
+                "stars": 9595,
                 "topics": [
                   "awesome-list",
                   "cyber-security",
@@ -937,10 +937,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-01-05T12:27:34Z",
-                "open_issues": 79,
+                "open_issues": 80,
                 "owner": "0x4D31",
                 "repo": "awesome-threat-detection",
-                "stars": 4812,
+                "stars": 4813,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -969,7 +969,7 @@
                 "open_issues": 28,
                 "owner": "DeepSpaceHarbor",
                 "repo": "Awesome-AI-Security",
-                "stars": 1712,
+                "stars": 1711,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -1226,7 +1226,7 @@
                 "open_issues": 121,
                 "owner": "BradyFU",
                 "repo": "Awesome-Multimodal-Large-Language-Models",
-                "stars": 18097,
+                "stars": 18098,
                 "topics": [
                   "chain-of-thought",
                   "in-context-learning",
@@ -1636,7 +1636,7 @@
                 "open_issues": 32,
                 "owner": "diff-usion",
                 "repo": "Awesome-Diffusion-Models",
-                "stars": 12385,
+                "stars": 12386,
                 "topics": [
                   "artificial-intelligence",
                   "diffusion-models",
@@ -1739,7 +1739,7 @@
                 "id": 1153373143,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-28T06:34:55Z",
+                "last_commit": "2026-11-30T06:39:54Z",
                 "open_issues": 1,
                 "owner": "longxiang-ai",
                 "repo": "awesome-video-diffusions",
@@ -1784,7 +1784,7 @@
                 "open_issues": 5,
                 "owner": "hoya012",
                 "repo": "deep_learning_object_detection",
-                "stars": 11381,
+                "stars": 11382,
                 "topics": [
                   "deep-learning",
                   "deep-neural-networks",
@@ -1811,7 +1811,7 @@
                 "open_issues": 47,
                 "owner": "kjw0612",
                 "repo": "awesome-deep-vision",
-                "stars": 11196,
+                "stars": 11198,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -1832,7 +1832,7 @@
                 "open_issues": 7,
                 "owner": "amusi",
                 "repo": "awesome-object-detection",
-                "stars": 7520,
+                "stars": 7521,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -1890,7 +1890,7 @@
                 "open_issues": 4,
                 "owner": "dk-liang",
                 "repo": "Awesome-Visual-Transformer",
-                "stars": 3589,
+                "stars": 3590,
                 "topics": [
                   "detr",
                   "transformer",
@@ -1918,7 +1918,7 @@
                 "open_issues": 5,
                 "owner": "Awesome3DGS",
                 "repo": "3D-Gaussian-Splatting-Papers",
-                "stars": 3200,
+                "stars": 3199,
                 "topics": [
                   "3d-gaussian-splatting",
                   "3dgs",
@@ -2135,10 +2135,10 @@
                 "language": "Python",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-25T02:12:24Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "leofan90",
                 "repo": "Awesome-World-Models",
-                "stars": 2067,
+                "stars": 2069,
                 "topics": [
                   "artificial-intelligence",
                   "autonomous-driving",
@@ -2189,7 +2189,7 @@
                 "open_issues": 25,
                 "owner": "keon",
                 "repo": "awesome-physical-ai",
-                "stars": 463,
+                "stars": 465,
                 "topics": [
                   "awesome",
                   "embodied-ai",
@@ -2215,7 +2215,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T04:01:10Z",
-                "open_issues": 2,
+                "open_issues": 3,
                 "owner": "wadeKeith",
                 "repo": "Awesome-Embodied-AI",
                 "stars": 256,
@@ -2272,7 +2272,7 @@
                 "id": 1176763419,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-27T01:33:03Z",
+                "last_commit": "2026-11-30T01:50:14Z",
                 "open_issues": 3,
                 "owner": "hanjianhua44",
                 "repo": "Awesome-VLA-Papers",
@@ -2368,7 +2368,7 @@
                 "open_issues": 2,
                 "owner": "eugeneyan",
                 "repo": "ml-surveys",
-                "stars": 2907,
+                "stars": 2908,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -2641,11 +2641,11 @@
                 "id": 673277958,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T08:01:48Z",
-                "open_issues": 128,
+                "last_commit": "2026-11-30T09:43:13Z",
+                "open_issues": 139,
                 "owner": "datajuicer",
                 "repo": "data-juicer",
-                "stars": 7286,
+                "stars": 7287,
                 "topics": [
                   "data",
                   "data-analysis",
@@ -2818,7 +2818,7 @@
                 "open_issues": 7,
                 "owner": "xialeiliu",
                 "repo": "Awesome-Incremental-Learning",
-                "stars": 4531,
+                "stars": 4532,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -2955,6 +2955,36 @@
             },
             {
               "node_type": "item",
+              "title": "Awesome Explainable AI",
+              "description": "explainability papers and resources.",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "A  collection of research materials on explainable AI/ML",
+                "homepage": null,
+                "id": 240843379,
+                "language": "Markdown",
+                "license": "MIT",
+                "last_commit": "2026-11-24T03:57:28Z",
+                "open_issues": 0,
+                "owner": "wangyongjie-ntu",
+                "repo": "Awesome-explainable-AI",
+                "stars": 1664,
+                "topics": [
+                  "counterfactual-explanations",
+                  "explainable-ai",
+                  "explanation-system",
+                  "interpretability",
+                  "interpretable-ai",
+                  "recourse",
+                  "xai",
+                  "xml"
+                ]
+              },
+              "first_seen": "2026-08-28T20:25:40.717Z"
+            },
+            {
+              "node_type": "item",
               "title": "Awesome LLM Interpretability",
               "description": "LLM interpretability tools, papers, communities, sparse autoencoders, probing, and mechanistic interpretability resources.",
               "children": [],
@@ -2973,36 +3003,6 @@
                 "topics": [
                   "awesome",
                   "awesome-list"
-                ]
-              },
-              "first_seen": "2026-08-28T20:25:40.717Z"
-            },
-            {
-              "node_type": "item",
-              "title": "Awesome Explainable AI",
-              "description": "explainability papers and resources.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A  collection of research materials on explainable AI/ML",
-                "homepage": null,
-                "id": 240843379,
-                "language": "Markdown",
-                "license": "MIT",
-                "last_commit": "2026-11-24T03:57:28Z",
-                "open_issues": 0,
-                "owner": "wangyongjie-ntu",
-                "repo": "Awesome-explainable-AI",
-                "stars": 1663,
-                "topics": [
-                  "counterfactual-explanations",
-                  "explainable-ai",
-                  "explanation-system",
-                  "interpretability",
-                  "interpretable-ai",
-                  "recourse",
-                  "xai",
-                  "xml"
                 ]
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -3080,7 +3080,7 @@
                 "open_issues": 6,
                 "owner": "optimass",
                 "repo": "continual_learning_papers",
-                "stars": 745,
+                "stars": 746,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -3150,7 +3150,7 @@
                 "open_issues": 7,
                 "owner": "aikorea",
                 "repo": "awesome-rl",
-                "stars": 10055,
+                "stars": 10057,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -3167,7 +3167,7 @@
                 "id": 80825974,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T12:12:41Z",
+                "last_commit": "2026-11-30T18:13:23Z",
                 "open_issues": 4,
                 "owner": "tigerneil",
                 "repo": "awesome-deep-rl",
@@ -3248,7 +3248,7 @@
                 "open_issues": 9,
                 "owner": "innovation-cat",
                 "repo": "Awesome-Federated-Machine-Learning",
-                "stars": 2101,
+                "stars": 2102,
                 "topics": [
                   "computer-vision",
                   "deep-learning",
@@ -3416,7 +3416,7 @@
                 "open_issues": 0,
                 "owner": "benedekrozemberczki",
                 "repo": "awesome-community-detection",
-                "stars": 2453,
+                "stars": 2454,
                 "topics": [
                   "bigclam",
                   "clustering",
@@ -3925,10 +3925,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2025-05-21T20:41:58Z",
-                "open_issues": 28,
+                "open_issues": 27,
                 "owner": "grananqvist",
                 "repo": "Awesome-Quant-Machine-Learning-Trading",
-                "stars": 4159,
+                "stars": 4161,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -3987,8 +3987,8 @@
                 "id": 1069616483,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-29T08:34:23Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-30T08:32:41Z",
+                "open_issues": 2,
                 "owner": "ai4s-research",
                 "repo": "awesome-ai-for-science",
                 "stars": 2125,
@@ -4020,7 +4020,7 @@
                 "open_issues": 6,
                 "owner": "gokceneraslan",
                 "repo": "awesome-deepbio",
-                "stars": 1995,
+                "stars": 1996,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -4041,7 +4041,7 @@
                 "open_issues": 18,
                 "owner": "AgenticHealthAI",
                 "repo": "Awesome-AI-Agents-for-Healthcare",
-                "stars": 1292,
+                "stars": 1293,
                 "topics": [
                   "agentic-ai",
                   "ai-agents",
@@ -4064,10 +4064,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T11:06:10Z",
-                "open_issues": 433,
+                "open_issues": 461,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench-science",
-                "stars": 988,
+                "stars": 990,
                 "topics": [
                   "agentic-ai",
                   "ai-for-science",
@@ -4157,8 +4157,8 @@
                 "id": 792692027,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T10:08:35Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-30T08:49:12Z",
+                "open_issues": 9,
                 "owner": "helicalAI",
                 "repo": "helical",
                 "stars": 237,
@@ -4397,11 +4397,11 @@
                 "id": 765083837,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T01:27:59Z",
-                "open_issues": 28,
+                "last_commit": "2026-11-30T10:13:49Z",
+                "open_issues": 15,
                 "owner": "opendatalab",
                 "repo": "MinerU",
-                "stars": 84497,
+                "stars": 84553,
                 "topics": [
                   "ai4science",
                   "document-analysis",
@@ -4435,11 +4435,11 @@
                 "id": 26898879,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:38:19Z",
+                "last_commit": "2026-11-30T21:26:50Z",
                 "open_issues": 172,
                 "owner": "awesomedata",
                 "repo": "awesome-public-datasets",
-                "stars": 80553,
+                "stars": 80587,
                 "topics": [
                   "aaron-swartz",
                   "awesome-public-datasets",
@@ -4465,7 +4465,7 @@
                 "open_issues": 379,
                 "owner": "openai",
                 "repo": "openai-cookbook",
-                "stars": 77562,
+                "stars": 77572,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -4487,11 +4487,11 @@
                 "id": 748713144,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T15:51:14Z",
-                "open_issues": 1074,
+                "last_commit": "2026-11-30T14:39:08Z",
+                "open_issues": 1070,
                 "owner": "huggingface",
                 "repo": "lerobot",
-                "stars": 29153,
+                "stars": 29171,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -4529,11 +4529,11 @@
                 "id": 676829188,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T07:04:56Z",
-                "open_issues": 950,
+                "last_commit": "2026-11-30T06:21:35Z",
+                "open_issues": 954,
                 "owner": "confident-ai",
                 "repo": "deepeval",
-                "stars": 19732,
+                "stars": 19739,
                 "topics": [
                   "evaluation-framework",
                   "evaluation-metrics",
@@ -4558,10 +4558,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-04T14:34:40Z",
-                "open_issues": 1425,
+                "open_issues": 1434,
                 "owner": "EleutherAI",
                 "repo": "lm-evaluation-harness",
-                "stars": 14557,
+                "stars": 14560,
                 "topics": [
                   "evaluation-framework",
                   "language-model",
@@ -4583,10 +4583,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T09:43:42Z",
-                "open_issues": 342,
+                "open_issues": 344,
                 "owner": "open-compass",
                 "repo": "opencompass",
-                "stars": 7654,
+                "stars": 7656,
                 "topics": [
                   "benchmark",
                   "evaluation",
@@ -4613,7 +4613,7 @@
                 "open_issues": 79,
                 "owner": "SWE-bench",
                 "repo": "SWE-bench",
-                "stars": 6263,
+                "stars": 6271,
                 "topics": [
                   "benchmark",
                   "language-model",
@@ -4638,7 +4638,7 @@
                 "open_issues": 38,
                 "owner": "fchollet",
                 "repo": "ARC-AGI",
-                "stars": 4855,
+                "stars": 4856,
                 "topics": [
                   "artificial-intelligence",
                   "intelligence-testing",
@@ -4664,7 +4664,7 @@
                 "open_issues": 79,
                 "owner": "openai",
                 "repo": "simple-evals",
-                "stars": 4715,
+                "stars": 4716,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -4681,11 +4681,11 @@
                 "id": 725956246,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T03:15:45Z",
-                "open_issues": 347,
+                "last_commit": "2026-11-30T09:53:47Z",
+                "open_issues": 349,
                 "owner": "open-compass",
                 "repo": "VLMEvalKit",
-                "stars": 4509,
+                "stars": 4508,
                 "topics": [
                   "chatgpt",
                   "claude",
@@ -4726,7 +4726,7 @@
                 "open_issues": 81,
                 "owner": "THUDM",
                 "repo": "AgentBench",
-                "stars": 3836,
+                "stars": 3837,
                 "topics": [
                   "chatgpt",
                   "gpt-4",
@@ -4748,8 +4748,8 @@
                 "id": 478037973,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T19:02:56Z",
-                "open_issues": 357,
+                "last_commit": "2026-11-30T21:34:05Z",
+                "open_issues": 364,
                 "owner": "embeddings-benchmark",
                 "repo": "mteb",
                 "stars": 3524,
@@ -4789,11 +4789,11 @@
                 "id": 718665019,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:31:20Z",
-                "open_issues": 548,
+                "last_commit": "2026-11-30T21:29:38Z",
+                "open_issues": 558,
                 "owner": "UKGovernmentBEIS",
                 "repo": "inspect_ai",
-                "stars": 3365,
+                "stars": 3375,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -4811,10 +4811,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-29T02:03:36Z",
-                "open_issues": 177,
+                "open_issues": 179,
                 "owner": "xlang-ai",
                 "repo": "OSWorld",
-                "stars": 3279,
+                "stars": 3278,
                 "topics": [
                   "agent",
                   "artificial-intelligence",
@@ -4868,10 +4868,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-21T07:12:57Z",
-                "open_issues": 373,
+                "open_issues": 375,
                 "owner": "sierra-research",
                 "repo": "tau2-bench",
-                "stars": 2536,
+                "stars": 2547,
                 "topics": [
                   "ai",
                   "benchmark",
@@ -4919,7 +4919,7 @@
                 "open_issues": 107,
                 "owner": "web-arena-x",
                 "repo": "webarena",
-                "stars": 1648,
+                "stars": 1649,
                 "topics": [
                   "agent",
                   "nlp"
@@ -4943,7 +4943,7 @@
                 "open_issues": 60,
                 "owner": "ServiceNow",
                 "repo": "BrowserGym",
-                "stars": 1451,
+                "stars": 1452,
                 "topics": [
                   "ai",
                   "llm",
@@ -4968,7 +4968,7 @@
                 "open_issues": 78,
                 "owner": "openai",
                 "repo": "frontier-evals",
-                "stars": 1347,
+                "stars": 1346,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -4989,7 +4989,7 @@
                 "open_issues": 78,
                 "owner": "openai",
                 "repo": "frontier-evals",
-                "stars": 1347,
+                "stars": 1346,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -5010,7 +5010,7 @@
                 "open_issues": 62,
                 "owner": "google-research",
                 "repo": "android_world",
-                "stars": 1031,
+                "stars": 1032,
                 "topics": []
               },
               "first_seen": "2026-09-21T15:20:35.207Z"
@@ -5059,7 +5059,7 @@
                 "open_issues": 28,
                 "owner": "TheAgentCompany",
                 "repo": "TheAgentCompany",
-                "stars": 825,
+                "stars": 826,
                 "topics": [
                   "agent",
                   "ai",
@@ -5084,10 +5084,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-29T15:21:08Z",
-                "open_issues": 321,
+                "open_issues": 322,
                 "owner": "UKGovernmentBEIS",
                 "repo": "inspect_evals",
-                "stars": 762,
+                "stars": 763,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:25:40.717Z"
@@ -5105,7 +5105,7 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2025-11-24T01:59:12Z",
-                "open_issues": 87,
+                "open_issues": 88,
                 "owner": "onejune2018",
                 "repo": "Awesome-LLM-Eval",
                 "stars": 663,
@@ -5170,7 +5170,7 @@
                 "open_issues": 59,
                 "owner": "scaleapi",
                 "repo": "SWE-bench_Pro-os",
-                "stars": 574,
+                "stars": 576,
                 "topics": []
               },
               "first_seen": "2026-09-21T15:20:35.207Z"
@@ -5228,7 +5228,7 @@
                 "open_issues": 48,
                 "owner": "zapier",
                 "repo": "AutomationBench",
-                "stars": 423,
+                "stars": 425,
                 "topics": [
                   "benchmarks",
                   "evals",
@@ -5318,11 +5318,11 @@
                 "id": 1289258261,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-02T15:28:38Z",
+                "last_commit": "2026-11-30T18:56:00Z",
                 "open_issues": 3,
                 "owner": "subinium",
                 "repo": "Awesome-Scientific-LLM-Benchmarks",
-                "stars": 43,
+                "stars": 44,
                 "topics": [
                   "ai-for-science",
                   "ai4science",
@@ -5348,7 +5348,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T17:10:58.084Z",
+    "last_updated": "2026-11-30T21:40:44.531Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of Artificial Intelligence (AI) Research, tracks the cutting edge trending of AI research, including recommender systems, computer vision, machine learning, etc.",

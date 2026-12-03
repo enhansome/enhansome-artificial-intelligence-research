@@ -39,7 +39,7 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ### Large Language Models
 
-* [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,532 | 🐛 461 | 📅 2025-07-31 - broad LLM papers, model lists, training, inference, evaluation, and tutorials.
+* [Awesome LLM](https://github.com/Hannibal046/Awesome-LLM) ⭐ 27,534 | 🐛 461 | 📅 2025-07-31 - broad LLM papers, model lists, training, inference, evaluation, and tutorials.
 * [Awesome LLM Reasoning](https://github.com/atfortes/Awesome-LLM-Reasoning) ⭐ 3,718 | 🐛 33 | 📅 2026-04-20 - reasoning, chain-of-thought, o1/R1-style methods, and multimodal reasoning.
 * [Awesome LLM Evaluation Papers](https://github.com/tjunlp-lab/Awesome-LLMs-Evaluation-Papers) ⭐ 813 | 🐛 31 | 📅 2024-05-08 - evaluation methods, benchmarks, and survey papers.
 * [Awesome Reasoning Foundation Models](https://github.com/reasoning-survey/Awesome-Reasoning-Foundation-Models) ⭐ 665 | 🐛 14 | 📅 2026-09-03 - reasoning with language, vision, and multimodal foundation models.
@@ -52,10 +52,10 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ### Reasoning, Post-Training, and Synthetic Data
 
-* [Open R1](https://github.com/huggingface/open-r1) ⭐ 26,497 | 🐛 1 | 🌐 Python | 📅 2026-10-26 - open reproduction project for DeepSeek-R1 training, evaluation, and synthetic reasoning data.
-* [verl](https://github.com/verl-project/verl) ⭐ 24,429 | 🐛 1,588 | 🌐 Python | 📅 2026-12-02 - flexible RL post-training framework for LLMs with scalable rollout and training infrastructure.
-* [TRL](https://github.com/huggingface/trl) ⭐ 19,887 | 🐛 277 | 🌐 Python | 📅 2026-12-02 - Hugging Face library for SFT, DPO, GRPO, reward modeling, and RLHF post-training.
-* [Awesome LLM Post-Training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training) ⭐ 2,593 | 🐛 27 | 🌐 Python | 📅 2026-09-05 - reasoning LLM post-training, RL, distillation, alignment, and evaluation resources.
+* [Open R1](https://github.com/huggingface/open-r1) ⭐ 26,498 | 🐛 1 | 🌐 Python | 📅 2026-10-26 - open reproduction project for DeepSeek-R1 training, evaluation, and synthetic reasoning data.
+* [verl](https://github.com/verl-project/verl) ⭐ 24,443 | 🐛 1,605 | 🌐 Python | 📅 2026-12-03 - flexible RL post-training framework for LLMs with scalable rollout and training infrastructure.
+* [TRL](https://github.com/huggingface/trl) ⭐ 19,892 | 🐛 274 | 🌐 Python | 📅 2026-12-03 - Hugging Face library for SFT, DPO, GRPO, reward modeling, and RLHF post-training.
+* [Awesome LLM Post-Training](https://github.com/mbzuai-oryx/Awesome-LLM-Post-training) ⭐ 2,594 | 🐛 27 | 🌐 Python | 📅 2026-09-05 - reasoning LLM post-training, RL, distillation, alignment, and evaluation resources.
 * [Awesome LLM Synthetic Data](https://github.com/wasiahmad/Awesome-LLM-Synthetic-Data) ⭐ 1,553 | 🐛 11 | 📅 2025-06-05 - synthetic data generation papers, tools, and guides for LLM training and post-training.
 * [Awesome Inference-Time Scaling](https://github.com/ThreeSR/Awesome-Inference-Time-Scaling) ⭐ 405 | 🐛 0 | 🌐 Python | 📅 2026-11-30 - inference/test-time compute, search, self-refinement, and verifier-guided reasoning papers.
 * [Awesome Test-Time Scaling in LLMs](https://github.com/testtimescaling/testtimescaling.github.io) ⭐ 113 | 🐛 9 | 🌐 HTML | 📅 2026-11-26 - survey-oriented taxonomy and paper list for test-time scaling.
@@ -63,35 +63,35 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 ### RAG, Search, and Knowledge-Intensive AI
 
 * [Database Learning](https://github.com/pingcap/awesome-database-learning) ⭐ 11,276 | 🐛 18 | 📅 2024-08-29 - database systems, data management, and ML-related database resources.
-* [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) ⭐ 3,624 | 🐛 37 | 🌐 Python | 📅 2026-11-27 - research toolkit for efficient RAG pipelines, datasets, metrics, and reproducible experiments.
-* [Awesome LLM KG](https://github.com/RManLuo/Awesome-LLM-KG) ⭐ 2,619 | 🐛 5 | 📅 2025-05-02 - unifying LLMs and knowledge graphs.
+* [FlashRAG](https://github.com/RUC-NLPIR/FlashRAG) ⭐ 3,625 | 🐛 37 | 🌐 Python | 📅 2026-11-27 - research toolkit for efficient RAG pipelines, datasets, metrics, and reproducible experiments.
+* [Awesome LLM KG](https://github.com/RManLuo/Awesome-LLM-KG) ⭐ 2,620 | 🐛 5 | 📅 2025-05-02 - unifying LLMs and knowledge graphs.
 * [Awesome RAG](https://github.com/coree/awesome-rag) ⭐ 455 | 🐛 26 | 📅 2025-12-01 - retrieval-augmented generation papers, tutorials, tools, and workshops.
 
 ### AI Agents
 
-* [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) ⭐ 31,167 | 🐛 1,398 | 📅 2026-08-21 - autonomous agent projects and resources.
+* [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) ⭐ 31,182 | 🐛 1,410 | 📅 2026-08-21 - autonomous agent projects and resources.
 * [Open Deep Research](https://github.com/langchain-ai/open_deep_research) ⚠️ Archived - open-source research agent implementation for iterative search, synthesis, and reporting.
-* [Awesome AI Agent Papers](https://github.com/VoltAgent/awesome-ai-agent-papers) ⭐ 1,927 | 🐛 1 | 📅 2026-11-29 - weekly updated 2026 agent research papers on memory, tools, evaluation, workflows, and security.
-* [Awesome GUI Agent](https://github.com/showlab/awesome-gui-agent) ⭐ 1,223 | 🐛 22 | 📅 2025-08-17 - papers and resources for multimodal GUI, browser, and computer-use agents.
+* [Awesome AI Agent Papers](https://github.com/VoltAgent/awesome-ai-agent-papers) ⭐ 1,928 | 🐛 1 | 📅 2026-11-29 - weekly updated 2026 agent research papers on memory, tools, evaluation, workflows, and security.
+* [Awesome GUI Agent](https://github.com/showlab/awesome-gui-agent) ⭐ 1,223 | 🐛 23 | 📅 2025-08-17 - papers and resources for multimodal GUI, browser, and computer-use agents.
 * [Awesome Data Agents](https://github.com/HKUSTDial/awesome-data-agents) ⭐ 807 | 🐛 0 | 🌐 Python | 📅 2026-11-08 - agents for data preparation, analysis, and data management.
-* [Awesome Computer Use](https://github.com/ranpox/awesome-computer-use) ⭐ 592 | 🐛 45 | 📅 2026-04-15 - computer-use GUI agent papers, projects, blogs, and benchmarks.
-* [Awesome Code Agents](https://github.com/euniai/awesome-code-agents) ⭐ 172 | 🐛 70 | 🌐 Python | 📅 2026-11-30 - coding agents, software engineering agents, benchmarks, and research papers.
+* [Awesome Computer Use](https://github.com/ranpox/awesome-computer-use) ⭐ 593 | 🐛 47 | 📅 2026-04-15 - computer-use GUI agent papers, projects, blogs, and benchmarks.
+* [Awesome Code Agents](https://github.com/euniai/awesome-code-agents) ⭐ 175 | 🐛 70 | 🌐 Python | 📅 2026-11-30 - coding agents, software engineering agents, benchmarks, and research papers.
 * [Awesome Agents for Science](https://github.com/OSU-NLP-Group/awesome-agents4science) ⭐ 103 | 🐛 7 | 📅 2024-12-11 - LLM agents for scientific research and development.
-* [Awesome Edge AI for Multimodal Agents](https://github.com/yh-yao/awesome-edge-ai-agents) ⭐ 44 | 🐛 2 | 📅 2026-10-29 - efficient multimodal agents on mobile and edge devices.
+* [Awesome Edge AI for Multimodal Agents](https://github.com/yh-yao/awesome-edge-ai-agents) ⭐ 44 | 🐛 1 | 📅 2026-12-03 - efficient multimodal agents on mobile and edge devices.
 * [Awesome LLM Agent Evaluation](https://github.com/vnageshwaran-de/Awesome-LLM-Agent-Evaluation) ⭐ 1 | 🐛 10 | 🌐 Python | 📅 2026-07-14 - living survey companion and benchmark corpus for LLM-agent evaluation.
 
 ### Agent Protocols, Memory, and Tooling
 
-* [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,716 | 🐛 5,942 | 📅 2026-12-01 - large curated list of Model Context Protocol servers for connecting agents to tools and data sources.
-* [MCP Agent](https://github.com/lastmile-ai/mcp-agent) ⭐ 8,595 | 🐛 197 | 🌐 Python | 📅 2026-01-25 - framework and patterns for building agents on top of Model Context Protocol.
-* [Awesome MCP Clients](https://github.com/punkpeye/awesome-mcp-clients) ⭐ 6,648 | 🐛 212 | 📅 2026-06-07 - MCP-capable clients and applications across desktop, IDE, CLI, and agent workflows.
-* [Awesome Agent Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) ⭐ 744 | 🐛 0 | 🌐 Python | 📅 2026-12-02 - papers, systems, and benchmarks for long-term memory, context engineering, retrieval, and reasoning in agents.
+* [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 98,769 | 🐛 6,055 | 📅 2026-12-03 - large curated list of Model Context Protocol servers for connecting agents to tools and data sources.
+* [MCP Agent](https://github.com/lastmile-ai/mcp-agent) ⭐ 8,595 | 🐛 202 | 🌐 Python | 📅 2026-01-25 - framework and patterns for building agents on top of Model Context Protocol.
+* [Awesome MCP Clients](https://github.com/punkpeye/awesome-mcp-clients) ⭐ 6,647 | 🐛 212 | 📅 2026-06-07 - MCP-capable clients and applications across desktop, IDE, CLI, and agent workflows.
+* [Awesome Agent Memory](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) ⭐ 746 | 🐛 1 | 🌐 Python | 📅 2026-12-02 - papers, systems, and benchmarks for long-term memory, context engineering, retrieval, and reasoning in agents.
 
 ### Alignment, Safety, Security, and Trustworthiness
 
-* [Machine Learning for Cyber Security](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,596 | 🐛 31 | 📅 2024-08-19 - ML methods for cyber security.
-* [Threat Detection and Hunting](https://github.com/0x4D31/awesome-threat-detection#research-papers) ⭐ 4,815 | 🐛 79 | 📅 2026-01-05 - practical security detection and hunting research resources.
-* [Awesome AI Security](https://github.com/DeepSpaceHarbor/Awesome-AI-Security) ⭐ 1,711 | 🐛 29 | 📅 2026-03-08 - adversarial ML, LLM security, and broader AI security.
+* [Machine Learning for Cyber Security](https://github.com/jivoi/awesome-ml-for-cybersecurity) ⭐ 9,600 | 🐛 31 | 📅 2024-08-19 - ML methods for cyber security.
+* [Threat Detection and Hunting](https://github.com/0x4D31/awesome-threat-detection#research-papers) ⭐ 4,818 | 🐛 81 | 📅 2026-01-05 - practical security detection and hunting research resources.
+* [Awesome AI Security](https://github.com/DeepSpaceHarbor/Awesome-AI-Security) ⭐ 1,712 | 🐛 29 | 📅 2026-03-08 - adversarial ML, LLM security, and broader AI security.
 * [Awesome AI Safety](https://github.com/Giskard-AI/awesome-ai-safety) ⭐ 228 | 🐛 23 | 📅 2025-04-14 - AI quality, testing, robustness, fairness, and privacy.
 * [Awesome AI Alignment](https://github.com/dit7ya/awesome-ai-alignment) ⭐ 83 | 🐛 1 | 📅 2023-07-14 - alignment research resources and reading paths.
 * [Awesome LLM Safety Papers](https://github.com/tjunlp-lab/Awesome-LLM-Safety-Papers) ⭐ 58 | 🐛 6 | 📅 2024-12-24 - LLM safety, alignment, jailbreaks, privacy, and robustness papers.
@@ -110,8 +110,8 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 * [Awesome Multimodal Large Language Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) ⭐ 18,099 | 🐛 123 | 📅 2026-10-29 - current MLLM papers, benchmarks, datasets, and evaluation.
 * [Awesome Multimodal ML](https://github.com/pliang279/awesome-multimodal-ml) ⭐ 6,959 | 🐛 15 | 📅 2024-08-20 - classic and modern multimodal machine learning resources.
-* [Awesome Vision-Language Models for Vision Tasks](https://github.com/jingyi0000/VLM_survey) ⭐ 3,132 | 🐛 2 | 📅 2026-11-16 - VLMs for classification, detection, segmentation, and other vision tasks.
-* [MMMU](https://github.com/MMMU-Benchmark/MMMU) ⭐ 603 | 🐛 4 | 🌐 Python | 📅 2026-11-13 - multidisciplinary multimodal understanding and reasoning benchmark with evaluation code and leaderboard.
+* [Awesome Vision-Language Models for Vision Tasks](https://github.com/jingyi0000/VLM_survey) ⭐ 3,133 | 🐛 2 | 📅 2026-11-16 - VLMs for classification, detection, segmentation, and other vision tasks.
+* [MMMU](https://github.com/MMMU-Benchmark/MMMU) ⭐ 605 | 🐛 4 | 🌐 Python | 📅 2026-11-13 - multidisciplinary multimodal understanding and reasoning benchmark with evaluation code and leaderboard.
 * [Awesome Multimodal Modeling](https://github.com/OpenEnvision-Lab/Awesome-Multimodal-Modeling) ⭐ 555 | 🐛 8 | 🌐 JavaScript | 📅 2026-11-15 - unified multimodal modeling across MLLMs, understanding, generation, and omni-modal agents.
 * [Video-MME-v2](https://github.com/MME-Benchmarks/Video-MME-v2) ⭐ 368 | 🐛 7 | 🌐 Python | 📅 2026-08-05 - benchmark and evaluation pipeline for comprehensive video understanding in multimodal models.
 * [MathVista](https://github.com/lupantech/MathVista) ⭐ 367 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2026-11-14 - benchmark, dataset, and leaderboard for mathematical reasoning in visual contexts.
@@ -137,13 +137,13 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 * [Deep Learning Object Detection](https://github.com/hoya012/deep_learning_object_detection) ⭐ 11,381 | 🐛 5 | 🌐 Python | 📅 2024-02-12 - object detection paper list with many classic references.
 * [Awesome Deep Vision](https://github.com/kjw0612/awesome-deep-vision) ⭐ 11,199 | 🐛 47 | 📅 2023-08-15 - classic deep vision resources with high historical value.
 * [Awesome Object Detection](https://github.com/amusi/awesome-object-detection) ⭐ 7,521 | 🐛 7 | 📅 2022-12-17 - object detection papers.
-* [Awesome Face Recognition](https://github.com/ChanChiChoi/awesome-Face_Recognition) ⭐ 4,769 | 🐛 11 | 📅 2023-02-09 - face detection, recognition, alignment, generation, and anti-spoofing.
+* [Awesome Face Recognition](https://github.com/ChanChiChoi/awesome-Face_Recognition) ⭐ 4,768 | 🐛 11 | 📅 2023-02-09 - face detection, recognition, alignment, generation, and anti-spoofing.
 * [Awesome Visual Transformer](https://github.com/dk-liang/Awesome-Visual-Transformer) ⭐ 3,590 | 🐛 4 | 📅 2025-01-07 - transformers for computer vision.
-* [3D Gaussian Splatting Papers](https://github.com/Awesome3DGS/3D-Gaussian-Splatting-Papers) ⭐ 3,199 | 🐛 5 | 🌐 Python | 📅 2026-06-12 - actively maintained 3D Gaussian Splatting paper tracker, including conference-specific lists.
+* [3D Gaussian Splatting Papers](https://github.com/Awesome3DGS/3D-Gaussian-Splatting-Papers) ⭐ 3,203 | 🐛 5 | 🌐 Python | 📅 2026-06-12 - actively maintained 3D Gaussian Splatting paper tracker, including conference-specific lists.
 * [Awesome Image Classification](https://github.com/weiaicunzai/awesome-image-classification) ⭐ 3,073 | 🐛 2 | 📅 2022-04-20 - image classification papers and code.
 * [Awesome Lane Detection](https://github.com/amusi/awesome-lane-detection) ⭐ 3,066 | 🐛 18 | 📅 2024-08-16 - lane detection papers.
-* [3D Point Cloud](https://github.com/zhulf0804/3D-PointCloud) ⭐ 2,952 | 🐛 4 | 🌐 Python | 📅 2024-08-30 - point cloud deep learning resources.
-* [Awesome Crowd Counting](https://github.com/gjy3035/Awesome-Crowd-Counting) ⭐ 2,619 | 🐛 17 | 📅 2026-01-24 - crowd counting papers and datasets.
+* [3D Point Cloud](https://github.com/zhulf0804/3D-PointCloud) ⭐ 2,951 | 🐛 4 | 🌐 Python | 📅 2024-08-30 - point cloud deep learning resources.
+* [Awesome Crowd Counting](https://github.com/gjy3035/Awesome-Crowd-Counting) ⭐ 2,618 | 🐛 17 | 📅 2026-01-24 - crowd counting papers and datasets.
 * [Awesome CBIR Papers](https://github.com/willard-yuan/awesome-cbir-papers) ⭐ 1,757 | 🐛 4 | 📅 2026-10-15 - image retrieval and content-based image retrieval.
 * [Awesome Point Cloud Analysis](https://github.com/NUAAXQ/awesome-point-cloud-analysis-2021) ⭐ 1,585 | 🐛 5 | 📅 2024-04-10 - 3D point cloud papers and datasets.
 
@@ -153,9 +153,9 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 * [Awesome World Models](https://github.com/leofan90/Awesome-World-Models) ⭐ 2,070 | 🐛 2 | 🌐 Python | 📅 2026-11-25 - world models for video generation, embodied AI, robotics, and autonomous driving.
 * [Awesome VLA Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics) ⭐ 505 | 🐛 7 | 📅 2026-10-19 - vision-language-action models and robot foundation model papers.
 * [Awesome Physical AI](https://github.com/keon/awesome-physical-ai) ⭐ 466 | 🐛 26 | 📅 2026-06-24 - VLA models, robot foundation models, world models, diffusion policies, evaluation, and safety.
-* [Awesome Embodied AI](https://github.com/wadeKeith/Awesome-Embodied-AI) ⭐ 257 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - embodied AI surveys, VLA models, datasets, simulators, humanoids, and safety.
+* [Awesome Embodied AI](https://github.com/wadeKeith/Awesome-Embodied-AI) ⭐ 257 | 🐛 1 | 🌐 Python | 📅 2026-12-03 - embodied AI surveys, VLA models, datasets, simulators, humanoids, and safety.
 * [Awesome World Models for Robots](https://github.com/operator22th/awesome-world-models-for-robots) ⭐ 144 | 🐛 2 | 📅 2026-03-30 - world-model papers, datasets, and workshops focused on robotics.
-* [Awesome VLA Papers](https://github.com/hanjianhua44/Awesome-VLA-Papers) ⭐ 39 | 🐛 3 | 🌐 Python | 📅 2026-12-01 - VLA papers covering robotics, autonomous driving, world models, and spatial reasoning.
+* [Awesome VLA Papers](https://github.com/hanjianhua44/Awesome-VLA-Papers) ⭐ 39 | 🐛 3 | 🌐 Python | 📅 2026-12-03 - VLA papers covering robotics, autonomous driving, world models, and spatial reasoning.
 
 ## Core Machine Learning Research
 
@@ -175,15 +175,15 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ### Data-Centric AI and Data Curation
 
-* [Data-Juicer](https://github.com/datajuicer/data-juicer) ⭐ 7,294 | 🐛 135 | 🌐 Python | 📅 2026-12-02 - data processing, cleaning, filtering, and analysis toolkit for foundation-model datasets.
+* [Data-Juicer](https://github.com/datajuicer/data-juicer) ⭐ 7,295 | 🐛 122 | 🌐 Python | 📅 2026-12-03 - data processing, cleaning, filtering, and analysis toolkit for foundation-model datasets.
 * [Awesome Open Data-Centric AI](https://github.com/Renumics/awesome-open-data-centric-ai) ⭐ 739 | 🐛 3 | 📅 2023-11-15 - open-source tools for data-centric AI on unstructured data.
 * [Awesome Synthetic Datasets](https://github.com/davanstrien/awesome-synthetic-datasets) ⭐ 343 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2026-11-04 - practical resources and examples for creating synthetic text and vision datasets.
 
 ### Robustness, Interpretability, and Learning Paradigms
 
 * [Awesome Self-Supervised Learning](https://github.com/jason718/awesome-self-supervised-learning) ⭐ 6,446 | 🐛 3 | 📅 2026-02-24 - self-supervised learning methods.
-* [Awesome Domain Adaptation](https://github.com/zhaoxin94/awesome-domain-adaptation) ⭐ 5,461 | 🐛 2 | 📅 2025-12-08 - domain adaptation papers and code.
-* [Awesome Incremental Learning](https://github.com/xialeiliu/Awesome-Incremental-Learning) ⭐ 4,533 | 🐛 7 | 📅 2026-10-26 - incremental and lifelong learning.
+* [Awesome Domain Adaptation](https://github.com/zhaoxin94/awesome-domain-adaptation) ⭐ 5,462 | 🐛 2 | 📅 2025-12-08 - domain adaptation papers and code.
+* [Awesome Incremental Learning](https://github.com/xialeiliu/Awesome-Incremental-Learning) ⭐ 4,534 | 🐛 7 | 📅 2026-10-26 - incremental and lifelong learning.
 * [Awesome Machine Learning Interpretability](https://github.com/jphall663/awesome-machine-learning-interpretability#review-and-general-papers) ⭐ 4,089 | 🐛 28 | 📅 2026-06-03 - responsible ML, interpretability, and explainability.
 * [Awesome Knowledge Distillation](https://github.com/dkozlov/awesome-knowledge-distillation) ⭐ 3,920 | 🐛 2 | 📅 2026-11-22 - distillation papers and implementations.
 * [Awesome Learning with Label Noise](https://github.com/subeeshvasu/Awesome-Learning-with-Label-Noise) ⭐ 2,716 | 🐛 3 | 📅 2025-05-03 - noisy-label learning papers.
@@ -198,19 +198,19 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ### Reinforcement Learning
 
-* [Awesome RL](https://github.com/aikorea/awesome-rl) ⭐ 10,057 | 🐛 7 | 📅 2023-05-25 - reinforcement learning resources.
-* [Awesome Deep RL](https://github.com/tigerneil/awesome-deep-rl) ⭐ 1,522 | 🐛 4 | 🌐 JavaScript | 📅 2026-12-02 - deep reinforcement learning papers.
+* [Awesome RL](https://github.com/aikorea/awesome-rl) ⭐ 10,056 | 🐛 7 | 📅 2023-05-25 - reinforcement learning resources.
+* [Awesome Deep RL](https://github.com/tigerneil/awesome-deep-rl) ⭐ 1,522 | 🐛 5 | 🌐 JavaScript | 📅 2026-12-03 - deep reinforcement learning papers.
 * [Deep Reasoning Papers](https://github.com/floodsung/Deep-Reasoning-Papers) ⭐ 315 | 🐛 3 | 📅 2022-05-30 - neural-symbolic, logical, visual, and planning-oriented reasoning.
 
 ### Federated and Privacy-Preserving ML
 
 * [Awesome Federated Machine Learning](https://github.com/innovation-cat/Awesome-Federated-Machine-Learning) ⭐ 2,103 | 🐛 9 | 📅 2024-05-30 - federated ML papers, books, code, tutorials, and videos.
-* [Awesome Federated Learning](https://github.com/weimingwill/awesome-federated-learning) ⭐ 737 | 🐛 1 | 🌐 Shell | 📅 2025-11-16 - federated learning papers and resources.
+* [Awesome Federated Learning](https://github.com/weimingwill/awesome-federated-learning) ⭐ 737 | 🐛 0 | 🌐 Shell | 📅 2026-12-03 - federated learning papers and resources.
 
 ### Graph Learning and Knowledge Graphs
 
-* [Must-Read Papers on GNN](https://github.com/thunlp/GNNPapers) ⭐ 16,847 | 🐛 15 | 📅 2023-12-20 - curated GNN papers.
-* [Graph-Based Deep Learning Literature](https://github.com/naganandy/graph-based-deep-learning-literature) ⭐ 5,117 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-10-20 - graph deep learning papers by venue.
+* [Must-Read Papers on GNN](https://github.com/thunlp/GNNPapers) ⭐ 16,848 | 🐛 15 | 📅 2023-12-20 - curated GNN papers.
+* [Graph-Based Deep Learning Literature](https://github.com/naganandy/graph-based-deep-learning-literature) ⭐ 5,118 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-10-20 - graph deep learning papers by venue.
 * [Awesome Graph Classification](https://github.com/benedekrozemberczki/awesome-graph-classification) ⭐ 4,805 | 🐛 0 | 🌐 Python | 📅 2023-03-18 - graph classification and representation learning.
 * [Awesome Community Detection](https://github.com/benedekrozemberczki/awesome-community-detection) ⭐ 2,455 | 🐛 0 | 🌐 Python | 📅 2025-12-20 - community detection papers.
 * [Awesome Graph Neural Networks](https://github.com/nnzhan/Awesome-Graph-Neural-Networks) ⭐ 2,313 | 🐛 7 | 📅 2023-12-29 - GNN paper list.
@@ -223,9 +223,9 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 ### Natural Language, Speech, and Audio
 
 * [Awesome Speech Recognition and Speech Synthesis Papers](https://github.com/zzw922cn/awesome-speech-recognition-speech-synthesis-papers) ⭐ 3,132 | 🐛 9 | 📅 2023-10-19 - ASR and TTS papers.
-* [Awesome Deep Learning Music](https://github.com/ybayle/awesome-deep-learning-music) ⭐ 3,005 | 🐛 10 | 🌐 TeX | 📅 2023-12-15 - deep learning for music.
+* [Awesome Deep Learning Music](https://github.com/ybayle/awesome-deep-learning-music) ⭐ 3,006 | 🐛 10 | 🌐 TeX | 📅 2023-12-15 - deep learning for music.
 * [Awesome Sentence Embedding](https://github.com/Separius/awesome-sentence-embedding) ⚠️ Archived - sentence embedding resources.
-* [Speech Synthesis Papers](https://github.com/xcmyz/speech-synthesis-paper) ⭐ 1,071 | 🐛 2 | 📅 2023-07-24 - speech synthesis paper list.
+* [Speech Synthesis Papers](https://github.com/xcmyz/speech-synthesis-paper) ⭐ 1,070 | 🐛 2 | 📅 2023-07-24 - speech synthesis paper list.
 * [Awesome Speech Enhancement](https://github.com/nanahou/Awesome-Speech-Enhancement) ⭐ 842 | 🐛 5 | 🌐 MATLAB | 📅 2020-12-01 - speech enhancement papers and tutorials.
 * [Awesome NLG](https://github.com/tokenmill/awesome-nlg) ⭐ 484 | 🐛 0 | 📅 2026-09-22 - natural language generation papers and resources.
 * [Awesome Large Speech Model](https://github.com/huangcanan/Awesome-Large-Speech-Model) ⭐ 28 | 🐛 1 | 📅 2025-11-08 - large speech/audio model papers, datasets, tools, applications, and benchmarks.
@@ -234,24 +234,24 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 * [RSTutorials](https://github.com/hongleizhang/RSPapers) ⭐ 6,516 | 🐛 1 | 📅 2026-10-26 - must-read recommender system papers.
 * [Real-Time Bidding Papers](https://github.com/wnzhang/rtb-papers) ⭐ 3,700 | 🐛 4 | 📅 2024-12-20 - RTB and computational advertising papers.
-* [Awesome Deep Learning Papers for Search, Recommendation, and Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) ⭐ 2,638 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - industrial search, recommendation, ranking, ads, LLM, and RL papers.
+* [Awesome Deep Learning Papers for Search, Recommendation, and Advertising](https://github.com/guyulongcs/Awesome-Deep-Learning-Papers-for-Search-Recommendation-Advertising) ⭐ 2,639 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - industrial search, recommendation, ranking, ads, LLM, and RL papers.
 * [Awesome Recommender System](https://github.com/scnu-dil/awesome-RecSys) ⭐ 284 | 🐛 0 | 🌐 TeX | 📅 2021-12-30 - recommender system papers.
 
 ### Science, Medicine, and Quant
 
-* [Awesome Quant Machine Learning Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) ⭐ 4,162 | 🐛 27 | 📅 2025-05-21 - quant trading and ML resources.
-* [Awesome GAN for Medical Imaging](https://github.com/xinario/awesome-gan-for-medical-imaging) ⭐ 2,363 | 🐛 2 | 📅 2022-05-29 - medical image synthesis papers.
-* [Awesome AI for Science](https://github.com/ai-boost/awesome-ai-for-science) ⭐ 2,128 | 🐛 0 | 📅 2026-12-01 - AI tools, papers, datasets, and frameworks for scientific discovery.
+* [Awesome Quant Machine Learning Trading](https://github.com/grananqvist/Awesome-Quant-Machine-Learning-Trading) ⭐ 4,164 | 🐛 28 | 📅 2025-05-21 - quant trading and ML resources.
+* [Awesome GAN for Medical Imaging](https://github.com/xinario/awesome-gan-for-medical-imaging) ⭐ 2,362 | 🐛 2 | 📅 2022-05-29 - medical image synthesis papers.
+* [Awesome AI for Science](https://github.com/ai-boost/awesome-ai-for-science) ⭐ 2,132 | 🐛 0 | 📅 2026-12-03 - AI tools, papers, datasets, and frameworks for scientific discovery.
 * [Awesome DeepBio](https://github.com/gokceneraslan/awesome-deepbio) ⭐ 1,996 | 🐛 6 | 📅 2021-11-07 - deep learning for computational biology.
-* [Awesome AI Agents for Healthcare](https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare) ⭐ 1,293 | 🐛 18 | 📅 2026-10-02 - healthcare agentic AI papers and resources.
-* [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) ⭐ 997 | 🐛 504 | 🌐 Python | 📅 2026-12-01 - terminal-agent benchmark for expert-curated scientific research workflows across domains.
+* [Awesome AI Agents for Healthcare](https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare) ⭐ 1,294 | 🐛 19 | 📅 2026-10-02 - healthcare agentic AI papers and resources.
+* [Terminal-Bench-Science](https://github.com/harbor-framework/terminal-bench-science) ⭐ 1,007 | 🐛 514 | 🌐 Python | 📅 2026-12-02 - terminal-agent benchmark for expert-curated scientific research workflows across domains.
 * [Awesome Scientific Language Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models) ⭐ 670 | 🐛 0 | 📅 2026-09-16 - scientific language models across math, physics, chemistry, materials, biology, medicine, and geoscience.
 * [Awesome Deep Research Agent](https://github.com/ai-agents-2030/awesome-deep-research-agent) ⭐ 639 | 🐛 10 | 📅 2025-09-18 - deep research agents, AI scientist systems, search-augmented reasoning, and research workflow papers.
-* [Awesome AI Scientist](https://github.com/ResearAI/Awesome-AI-Scientist) ⭐ 316 | 🐛 3 | 📅 2025-10-31 - survey-style collection on AI scientists, AI researchers, AI engineers, and automated research pipelines.
+* [Awesome AI Scientist](https://github.com/ResearAI/Awesome-AI-Scientist) ⭐ 317 | 🐛 3 | 📅 2025-10-31 - survey-style collection on AI scientists, AI researchers, AI engineers, and automated research pipelines.
 * [Helical](https://github.com/helicalAI/helical) ⭐ 237 | 🐛 10 | 🌐 Python | 📅 2026-12-01 - framework for using and fine-tuning bio foundation models across genomics and transcriptomics.
-* [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) ⭐ 189 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - benchmark and evaluation harness for language agents on data-driven scientific discovery tasks.
+* [ScienceAgentBench](https://github.com/OSU-NLP-Group/ScienceAgentBench) ⭐ 190 | 🐛 0 | 🌐 Python | 📅 2026-11-16 - benchmark and evaluation harness for language agents on data-driven scientific discovery tasks.
 * [ChemBench](https://github.com/lamalab-org/chembench) ⭐ 147 | 🐛 63 | 🌐 Python | 📅 2026-01-26 - benchmark suite and evaluation package for chemistry-focused language and multimodal models.
-* [Awesome AI for Research](https://github.com/THU-KEG/Awesome-AI-for-Research) ⭐ 140 | 🐛 3 | 🌐 Python | 📅 2026-08-24 - AI-for-research papers and systems organized by research stage, role, domain, and evaluation.
+* [Awesome AI for Research](https://github.com/THU-KEG/Awesome-AI-for-Research) ⭐ 141 | 🐛 3 | 🌐 Python | 📅 2026-08-24 - AI-for-research papers and systems organized by research stage, role, domain, and evaluation.
 * [AIRS-Bench](https://github.com/facebookresearch/airs-bench) ⭐ 127 | 🐛 4 | 🌐 Python | 📅 2026-10-10 - benchmark and evaluation code for AI research science agents on tasks from machine learning papers.
 * [SciAgentArena](https://sciagentarena.github.io/) - living benchmark for evaluating AI agents on real-world scientific research tasks across domains.
 * [FrontierScience](https://openai.com/index/frontierscience/) - expert-level scientific reasoning benchmark across physics, chemistry, and biology.
@@ -259,8 +259,8 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ### Anomaly Detection
 
-* [Anomaly Detection Resources](https://github.com/yzhao062/anomaly-detection-resources#4-papers) ⭐ 9,464 | 🐛 14 | 🌐 Python | 📅 2026-03-02 - anomaly detection papers, books, code, and datasets.
-* [Awesome Anomaly Detection](https://github.com/hoya012/awesome-anomaly-detection) ⭐ 2,926 | 🐛 10 | 📅 2022-09-20 - anomaly detection papers and resources.
+* [Anomaly Detection Resources](https://github.com/yzhao062/anomaly-detection-resources#4-papers) ⭐ 9,466 | 🐛 14 | 🌐 Python | 📅 2026-03-02 - anomaly detection papers, books, code, and datasets.
+* [Awesome Anomaly Detection](https://github.com/hoya012/awesome-anomaly-detection) ⭐ 2,925 | 🐛 10 | 📅 2022-09-20 - anomaly detection papers and resources.
 
 ## Research Feeds, Benchmarks, and Model/Data Hubs
 
@@ -274,42 +274,42 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ### Models, Datasets, and Evaluation
 
-* [MinerU](https://github.com/OpenDataLab/MinerU) ⭐ 84,607 | 🐛 14 | 🌐 Python | 📅 2026-12-02 - open-source document extraction tool for converting complex PDFs and Office files into Markdown/JSON.
-* [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,601 | 🐛 172 | 📅 2026-11-30 - topic-centric list of public datasets.
-* [OpenAI Cookbook](https://github.com/openai/openai-cookbook) ⭐ 77,600 | 🐛 381 | 🌐 Jupyter Notebook | 📅 2026-12-01 - practical examples and guides for building and evaluating AI systems.
-* [LeRobot](https://github.com/huggingface/lerobot) ⭐ 29,199 | 🐛 1,055 | 🌐 Python | 📅 2026-12-02 - open models, datasets, tools, and tutorials for robotics research.
-* [OpenAI Evals](https://github.com/openai/evals) ⭐ 19,826 | 🐛 357 | 🌐 Python | 📅 2026-04-14 - framework and open registry for evaluating LLMs and LLM systems.
-* [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,825 | 🐛 961 | 🌐 Python | 📅 2026-12-01 - LLM evaluation framework for unit-style tests, RAG metrics, agents, and CI workflows.
-* [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,569 | 🐛 1,441 | 🌐 Python | 📅 2026-11-04 - widely used framework for evaluating language models on many benchmark tasks.
-* [OpenCompass](https://github.com/open-compass/opencompass) ⭐ 7,661 | 🐛 351 | 🌐 Python | 📅 2026-12-01 - open evaluation platform for LLMs and multimodal models.
-* [SWE-bench](https://github.com/SWE-bench/SWE-bench) ⭐ 6,281 | 🐛 80 | 🌐 Python | 📅 2026-09-18 - benchmark and evaluation harness for real-world software engineering issue resolution.
-* [ARC-AGI](https://github.com/fchollet/ARC-AGI) ⭐ 4,856 | 🐛 38 | 🌐 JavaScript | 📅 2025-04-04 - abstraction-and-reasoning benchmark for testing generalization on novel visual puzzle tasks.
-* [Simple Evals](https://github.com/openai/simple-evals) ⭐ 4,716 | 🐛 79 | 🌐 Python | 📅 2026-04-22 - lightweight evaluation examples and baseline eval implementations.
-* [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) ⭐ 4,513 | 🐛 351 | 🌐 Python | 📅 2026-11-30 - open-source toolkit for evaluating large vision-language models across many multimodal benchmarks.
-* [AgentBench](https://github.com/THUDM/AgentBench) ⭐ 3,838 | 🐛 81 | 🌐 Python | 📅 2026-02-08 - benchmark and leaderboard for evaluating LLM agents across interactive environments.
-* [MTEB](https://github.com/embeddings-benchmark/mteb) ⭐ 3,527 | 🐛 353 | 🌐 Python | 📅 2026-12-01 - embedding benchmark suite and leaderboard across languages, tasks, and modalities.
-* [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) ⭐ 3,394 | 🐛 548 | 🌐 Python | 📅 2026-12-02 - open-source framework for LLM, multimodal, coding, and agent evaluations.
-* [OSWorld](https://github.com/xlang-ai/OSWorld) ⭐ 3,282 | 🐛 181 | 🌐 Python | 📅 2026-11-29 - benchmark for multimodal agents completing open-ended tasks in real computer environments.
-* [HELM](https://github.com/stanford-crfm/helm) ⭐ 2,981 | 🐛 133 | 🌐 Python | 📅 2026-09-01 - holistic evaluation framework and leaderboards for language, multimodal, safety, and domain benchmarks.
-* [tau2-bench](https://github.com/sierra-research/tau2-bench) ⭐ 2,556 | 🐛 373 | 🌐 Python | 📅 2026-12-01 - tool-agent-user interaction benchmark for text and voice customer-service agents.
-* [MLE-bench](https://github.com/openai/mle-bench) ⭐ 1,809 | 🐛 20 | 🌐 Python | 📅 2026-04-24 - benchmark for measuring how well AI agents perform at machine learning engineering.
+* [MinerU](https://github.com/OpenDataLab/MinerU) ⭐ 84,686 | 🐛 18 | 🌐 Python | 📅 2026-12-03 - open-source document extraction tool for converting complex PDFs and Office files into Markdown/JSON.
+* [Awesome Public Datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,631 | 🐛 173 | 📅 2026-12-02 - topic-centric list of public datasets.
+* [OpenAI Cookbook](https://github.com/openai/openai-cookbook) ⭐ 77,623 | 🐛 380 | 🌐 Jupyter Notebook | 📅 2026-12-01 - practical examples and guides for building and evaluating AI systems.
+* [LeRobot](https://github.com/huggingface/lerobot) ⭐ 29,221 | 🐛 1,048 | 🌐 Python | 📅 2026-12-03 - open models, datasets, tools, and tutorials for robotics research.
+* [DeepEval](https://github.com/confident-ai/deepeval) ⭐ 19,868 | 🐛 975 | 🌐 Python | 📅 2026-12-02 - LLM evaluation framework for unit-style tests, RAG metrics, agents, and CI workflows.
+* [OpenAI Evals](https://github.com/openai/evals) ⭐ 19,827 | 🐛 359 | 🌐 Python | 📅 2026-04-14 - framework and open registry for evaluating LLMs and LLM systems.
+* [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) ⭐ 14,576 | 🐛 1,458 | 🌐 Python | 📅 2026-11-04 - widely used framework for evaluating language models on many benchmark tasks.
+* [OpenCompass](https://github.com/open-compass/opencompass) ⭐ 7,667 | 🐛 352 | 🌐 Python | 📅 2026-12-03 - open evaluation platform for LLMs and multimodal models.
+* [SWE-bench](https://github.com/SWE-bench/SWE-bench) ⭐ 6,283 | 🐛 80 | 🌐 Python | 📅 2026-09-18 - benchmark and evaluation harness for real-world software engineering issue resolution.
+* [ARC-AGI](https://github.com/fchollet/ARC-AGI) ⭐ 4,855 | 🐛 38 | 🌐 JavaScript | 📅 2025-04-04 - abstraction-and-reasoning benchmark for testing generalization on novel visual puzzle tasks.
+* [Simple Evals](https://github.com/openai/simple-evals) ⭐ 4,716 | 🐛 80 | 🌐 Python | 📅 2026-04-22 - lightweight evaluation examples and baseline eval implementations.
+* [VLMEvalKit](https://github.com/open-compass/VLMEvalKit) ⭐ 4,512 | 🐛 350 | 🌐 Python | 📅 2026-12-03 - open-source toolkit for evaluating large vision-language models across many multimodal benchmarks.
+* [AgentBench](https://github.com/THUDM/AgentBench) ⭐ 3,841 | 🐛 81 | 🌐 Python | 📅 2026-02-08 - benchmark and leaderboard for evaluating LLM agents across interactive environments.
+* [MTEB](https://github.com/embeddings-benchmark/mteb) ⭐ 3,528 | 🐛 361 | 🌐 Python | 📅 2026-12-03 - embedding benchmark suite and leaderboard across languages, tasks, and modalities.
+* [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) ⭐ 3,404 | 🐛 545 | 🌐 Python | 📅 2026-12-03 - open-source framework for LLM, multimodal, coding, and agent evaluations.
+* [OSWorld](https://github.com/xlang-ai/OSWorld) ⭐ 3,284 | 🐛 181 | 🌐 Python | 📅 2026-11-29 - benchmark for multimodal agents completing open-ended tasks in real computer environments.
+* [HELM](https://github.com/stanford-crfm/helm) ⭐ 2,982 | 🐛 133 | 🌐 Python | 📅 2026-09-01 - holistic evaluation framework and leaderboards for language, multimodal, safety, and domain benchmarks.
+* [tau2-bench](https://github.com/sierra-research/tau2-bench) ⭐ 2,568 | 🐛 374 | 🌐 Python | 📅 2026-12-01 - tool-agent-user interaction benchmark for text and voice customer-service agents.
+* [MLE-bench](https://github.com/openai/mle-bench) ⭐ 1,810 | 🐛 20 | 🌐 Python | 📅 2026-04-24 - benchmark for measuring how well AI agents perform at machine learning engineering.
 * [WebArena](https://github.com/web-arena-x/webarena) ⭐ 1,653 | 🐛 107 | 🌐 Python | 📅 2025-11-26 - realistic self-hosted web environment and benchmark for autonomous web agents.
 * [BrowserGym](https://github.com/ServiceNow/BrowserGym) ⭐ 1,453 | 🐛 60 | 🌐 Python | 📅 2026-11-18 - extensible Gym environment for web-agent research with packaged browser automation benchmarks.
 * [SWE-Lancer](https://github.com/openai/frontier-evals/tree/main/project/swelancer) ⭐ 1,347 | 🐛 78 | 🌐 Python | 📅 2026-10-12 - benchmark of real freelance software engineering tasks with end-to-end tests and managerial decisions.
 * [PaperBench](https://github.com/openai/frontier-evals/tree/main/project/paperbench) ⭐ 1,347 | 🐛 78 | 🌐 Python | 📅 2026-10-12 - benchmark for end-to-end replication of state-of-the-art AI papers.
 * [AndroidWorld](https://github.com/google-research/android_world) ⭐ 1,032 | 🐛 63 | 🌐 Python | 📅 2026-11-10 - environment and benchmark for autonomous agents operating Android apps through an emulator.
-* [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) ⭐ 979 | 🐛 59 | 🌐 Python | 📅 2025-07-16 - contamination-aware benchmark for code generation, repair, execution, and test prediction.
-* [The Agent Company](https://github.com/TheAgentCompany/TheAgentCompany) ⭐ 826 | 🐛 29 | 🌐 Python | 📅 2025-11-17 - benchmark for autonomous agents completing workplace tasks in a simulated software company.
-* [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) ⭐ 764 | 🐛 318 | 🌐 Python | 📅 2026-12-02 - community collection of ready-to-run benchmark implementations for Inspect AI.
-* [Awesome LLM Eval](https://github.com/onejune2018/awesome-llm-eval) ⭐ 663 | 🐛 89 | 📅 2025-11-24 - tools, datasets, benchmarks, leaderboards, papers, and demos for LLM evaluation.
+* [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench) ⭐ 982 | 🐛 61 | 🌐 Python | 📅 2025-07-16 - contamination-aware benchmark for code generation, repair, execution, and test prediction.
+* [The Agent Company](https://github.com/TheAgentCompany/TheAgentCompany) ⭐ 828 | 🐛 29 | 🌐 Python | 📅 2025-11-17 - benchmark for autonomous agents completing workplace tasks in a simulated software company.
+* [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals) ⭐ 768 | 🐛 318 | 🌐 Python | 📅 2026-12-02 - community collection of ready-to-run benchmark implementations for Inspect AI.
+* [Awesome LLM Eval](https://github.com/onejune2018/awesome-llm-eval) ⭐ 663 | 🐛 90 | 📅 2025-11-24 - tools, datasets, benchmarks, leaderboards, papers, and demos for LLM evaluation.
 * [MLGym](https://github.com/facebookresearch/MLGym) ⚠️ Archived - framework and benchmark for evaluating AI research agents on open-ended machine learning tasks.
-* [SWE-bench Pro](https://github.com/scaleapi/SWE-bench_Pro-os) ⭐ 576 | 🐛 59 | 🌐 Python | 📅 2026-11-25 - long-horizon software engineering benchmark for agents on larger production codebases.
+* [SWE-bench Pro](https://github.com/scaleapi/SWE-bench_Pro-os) ⭐ 577 | 🐛 59 | 🌐 Python | 📅 2026-11-25 - long-horizon software engineering benchmark for agents on larger production codebases.
 * [BigCodeBench](https://github.com/bigcode-project/bigcodebench) ⚠️ Archived - practical code-generation benchmark with diverse function calls, complex instructions, and a leaderboard.
-* [AutomationBench](https://github.com/zapier/AutomationBench) ⭐ 425 | 🐛 48 | 🌐 Python | 📅 2026-08-04 - benchmark for evaluating AI agents on realistic business workflows across simulated SaaS tools.
+* [AutomationBench](https://github.com/zapier/AutomationBench) ⭐ 427 | 🐛 48 | 🌐 Python | 📅 2026-08-04 - benchmark for evaluating AI agents on realistic business workflows across simulated SaaS tools.
 * [SciCode](https://github.com/scicode-bench/SciCode) ⭐ 246 | 🐛 28 | 🌐 Python | 📅 2026-11-23 - scientist-curated benchmark for code generation on realistic scientific research problems.
 * [RE-Bench](https://github.com/METR/RE-Bench) ⚠️ Archived - benchmark for evaluating AI agents on frontier AI research and development tasks against human experts.
 * [Awesome AI Benchmarks](https://github.com/panilya/awesome-ai-benchmarks) ⭐ 53 | 🐛 10 | 🌐 TypeScript | 📅 2026-08-28 - searchable collection of benchmarks for agents, reasoning, code, multimodal, translation, and other AI domains.
-* [Awesome Scientific LLM Benchmarks](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) ⭐ 44 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - benchmarks for evaluating LLMs on scientific reasoning, discovery, and domain knowledge.
+* [Awesome Scientific LLM Benchmarks](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) ⭐ 45 | 🐛 3 | 🌐 TypeScript | 📅 2026-11-30 - benchmarks for evaluating LLMs on scientific reasoning, discovery, and domain knowledge.
 * [Hugging Face Models](https://huggingface.co/models) - model hub for open models.
 * [Hugging Face Datasets](https://huggingface.co/datasets) - dataset hub for ML research.
 * [Open LLM Leaderboard](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) - open model evaluation leaderboard.
@@ -340,4 +340,4 @@ A curated meta-list of AI research paper lists, surveys, benchmarks, model hubs,
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
